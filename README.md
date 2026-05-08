@@ -1,2 +1,4 @@
 # git-exercise
 Hello, this is my first Git exercise!
+
+This is my second change!
